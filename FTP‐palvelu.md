@@ -39,3 +39,8 @@ Match Group contentcreators
 ForceCommand internal-sftp
 
 ```
+WinSCP:ssä on bugi, joka saattaa estää tilin käyttämisen. Silloin muutetaan käyttäjän asetuksia seuraavasti:
+
+![image](https://github.com/user-attachments/assets/09b1524d-38ae-4ae2-b362-f2f3fd0eed68)
+
+
