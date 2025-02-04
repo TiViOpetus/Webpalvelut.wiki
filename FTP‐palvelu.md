@@ -14,11 +14,7 @@ Seuraavaksi luodaan käyttäjätunnus ja liitetään se tähän ryhmään. Tyypi
 Seuraavaksi muokataan asetustiedosto komennolla `nano /etc/ssh/sshd_config`. Tiedostoon tehdään seuraavat lisäykset:
 
 ```shell
-# Add group contentcreators to settings
-Match Group contentcreators
-
-# Restrict commands to stp only
-ForceCommand internal-sftp# Allow client to pass locale environment variables
+# Allow client to pass locale environment variables
 AcceptEnv LANG LC_*
 
 # override default of no subsystems
@@ -30,11 +26,11 @@ Subsystem sftp internal-sftp
 #       AllowTcpForwarding no
 #       PermitTTY no
 #       ForceCommand cvs server
+
 # Add group contentcreators to settings
 Match Group contentcreators
 
-# Restrict commands to stp only
+# Restrict commands to SFTP  only
 ForceCommand internal-sftp
-
 
 ```
