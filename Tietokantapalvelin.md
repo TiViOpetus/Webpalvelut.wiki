@@ -12,4 +12,9 @@ Kaikkikäyttäjät pääsevät näistä osoitteista kaikkiin tietokantoihin ja s
 Kun `.conf`-tiedostoja on muokattu, palvelin on käynnistettävä uudelleen Webminin stop ja start-painikkeiden avulla tai annettava komentoriviltä komento `systemctl restart postgresql`.
 
 # Hallintatyökalujen asentaminen
-Windows-työasemaan asennetaan **PG Admin 4** -ohjelma [Pg Admin org:n sivuilta](https://www.pgadmin.org/download/pgadmin-4-windows/). Jos koneessa on ennestään hallintaohjelma, se kannattaa poistaa kokonaisuudessaan ennen uuden version asentamista. Tietokantojen suunnittelua varten asennetaan **SQL Power Architect** -sovellus [Best of BI:n sivuilta](https://bestofbi.com/products/sql-power-architect-data-modeling/). Koska itse palvelin on asennettu Debian-alustalle, tarvitaan Windows-ajurit. **Java Database Connector (JDBC)** ajurit mahdollistavat SQL Power Architect -sovelluksen ja **DBeaver** -monitietokantasovelluksen käyttämisen. Ajurit ladataan [Postgresql.org:n sivuilta](https://jdbc.postgresql.org/download/)
+Windows-työasemaan asennetaan **PG Admin 4** -ohjelma [Pg Admin org:n sivuilta](https://www.pgadmin.org/download/pgadmin-4-windows/). Jos koneessa on ennestään hallintaohjelma, se kannattaa poistaa kokonaisuudessaan ennen uuden version asentamista. Tietokantojen suunnittelua varten asennetaan **SQL Power Architect** -sovellus [Best of BI:n sivuilta](https://bestofbi.com/products/sql-power-architect-data-modeling/). Koska itse palvelin on asennettu Debian-alustalle, tarvitaan Windows-ajurit. **Java Database Connector (JDBC)** ajurit mahdollistavat SQL Power Architect -sovelluksen ja **DBeaver** -monitietokantasovelluksen käyttämisen. Ajurit ladataan [Postgresql.org:n sivuilta](https://jdbc.postgresql.org/download/).
+
+## PG Admin
+PG Admin on ilmainen hallintatyökalu PostgreSQL-tietokantapalvelinten ylläpitoon. Sovelluksessa on runsaasti virheitä ja siitä syystä sitä kannattaa päivittää aina, kun ohjelma ilmoittaa uudesta päivityksestä. Tietokantayhteyden määrittely näyttää seuraavalta:
+
+![image](https://github.com/user-attachments/assets/6893b179-7156-4390-9461-897d79b679b8)
