@@ -26,7 +26,7 @@ Sovellukseen on alussa lisättävä JDBC-ajurit. Ajurit lisätään `.jar`-tiedo
 
 ![image](https://github.com/user-attachments/assets/78aaa4d0-8418-4524-9829-732bee5ed8c5)
 
-Yhteyden luomisen jälkeen on aina syytä testata yhteyden toiminta `Test Connection` -painikkeella.
+Yhteyden luomisen jälkeen on aina syytä testata yhteyden toiminta `Test Connection` -painikkeella. JDBC-ajurit löytyvät [Postgresql.org:n sivuilta](https://jdbc.postgresql.org/download/)
 
 ## DBeaver
 Yhteys tietokantaan luodaan painikevalikon "töpseli"-painikkeen avulla. Tietokannan tyypiksi valitaan PostgreSQL ja annetaan tietokannan yhteystiedot:
