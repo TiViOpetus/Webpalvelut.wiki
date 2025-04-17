@@ -54,6 +54,8 @@ Sekä käyttäjälle että ryhmälle voidaan määritellä käyttöoikeuksia eri
 `INSERT` | Lisätä tietoa
 `UPDATE` | Muokata tietoja
 `DELETE` | Poistaa tietoja
-`TRUNCATE` |
-`CREATE` |
-`GRANT` |
+`TRUNCATE` | Poistaa kaikki tiedot
+`CREATE` | Luoda tietokantobjekteja
+`GRANT` | Myöntää oikeuksia
+`REFERENCES` | Määritellä relaatioviittauksia
+`TRIGGER` | Käyttää liipaisimia 
